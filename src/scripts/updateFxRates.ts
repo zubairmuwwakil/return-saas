@@ -1,7 +1,7 @@
 import { prisma } from "@/lib/data-access/prisma";
 
-// Source: ECB via exchangerate.host (free, no key). Base EUR.
-const FX_ENDPOINT = "https://api.exchangerate.host/latest?base=EUR";
+// Source: ECB reference rates, no key. Base EUR.
+const FX_ENDPOINT = "https://allratestoday.com/api/compat/exchangerate-host/latest?base=EUR";
 
 async function fetchRates() {
   const res = await fetch(FX_ENDPOINT);
